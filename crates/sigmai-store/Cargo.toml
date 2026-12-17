@@ -1,0 +1,14 @@
+[package]
+name = "sigmai-store"
+description = "SQLite persistence and OS keychain secrets for sigmAI"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+uuid.workspace = true
+keyring = { version = "3", features = ["apple-native", "windows-native", "linux-native"] }
+rusqlite = { version = "0.44.0", features = ["bundled"] }

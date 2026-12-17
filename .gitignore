@@ -1,0 +1,20 @@
+# Rust
+/target/
+
+# Frontend
+node_modules/
+app/dist/
+app/src-tauri/gen/
+*.tsbuildinfo
+
+# OS / editor
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Local data & secrets (never commit)
+.env
+.env.*
+*.db
+*.db-*

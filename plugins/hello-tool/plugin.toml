@@ -1,0 +1,8 @@
+# sigmAI plugin manifest — see docs/PLUGIN_PROTOCOL.md
+id = "hello-tool"
+name = "Hello Tool"
+version = "0.1.0"
+description = "Reference plugin: a couple of tiny tools. Copy this folder to start a new plugin."
+kind = "process"          # "process" (sigmAI JSON-RPC over stdio) or "mcp" (standard MCP server)
+command = "python3"
+args = ["main.py"]
